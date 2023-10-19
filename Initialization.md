@@ -1,0 +1,3 @@
+The general initialization is in [initialize.py](initialize.py) by calling `initialize_session_state`. It defines the `st.session_state` variables (if they don't exist). You can clear this state via the streamlit UI.
+
+If the variables aren't initialized, they will be with the values on the `defaults` list. These values are lazyly evaluated (using lambdas or functions). The order is important, that's why `defaults` is a list and not a dict.
