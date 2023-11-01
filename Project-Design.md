@@ -1,0 +1,1 @@
+![](https://github.com/Calcoph/ai-slide-talk/blob/master/documentation/SlideChatter.png)
