@@ -1,5 +1,3 @@
-# Motivation/Objectives
-
-# Publications
-
-# Content structure
+# 1.  Motivation/Objectives
+Education is a universal right, but language barriers often hinder the learning experience for students worldwide. SlideChatter aims to break down these barriers by leveraging the power of the GPT API. With this innovative platform, students can seamlessly engage with their lecture slides in multiple languages, including Spanish, German, and English. This technology-driven approach not only fosters inclusivity but also enhances the efficacy of learning. By enabling students to interact with their course materials and seek clarification, SlideChatter empowers them to overcome language constraints, fosters deeper comprehension, and promotes cross-cultural collaboration.
+# 2. 
