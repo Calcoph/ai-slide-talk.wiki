@@ -1,5 +1,3 @@
-# Introduction
-
 # Motivation/Objectives
 
 # Publications
