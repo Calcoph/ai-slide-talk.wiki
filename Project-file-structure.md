@@ -1,4 +1,5 @@
 ai-slide-talk<br>
+├─[.streamlit](.streamlit)<br>
 ├─[data](data)<br>
 │ └─[embeddings](embeddings)<br>
 ├─[slidechatter](slidechatter)<br>
