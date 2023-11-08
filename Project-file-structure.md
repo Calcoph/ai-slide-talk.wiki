@@ -1,20 +1,20 @@
 ai-slide-talk<br>
-├─[.streamlit](#.streamlit)<br>
-│ └─[secrets.toml](#secrets.toml)<br>
+├─[.streamlit](#streamlit)<br>
+│ └─[secrets.toml](#secretstoml)<br>
 ├─[data](#data)<br>
 │ └─[embeddings](#embeddings)<br>
 ├─[pages](#pages)<br>
-│ ├─[LectureUpload.py](#LectureUpload.py)<br>
-│ └─[User Settings.py](#User-Settings.py)<br>
+│ ├─[LectureUpload.py](#LectureUploadpy)<br>
+│ └─[User Settings.py](#User-Settingspy)<br>
 ├─[slidechatter](#slidechatter)<br>
-├─[ai_slide_talk.py](#ai_slide_talk.py)<br>
-├─[auth_helpers.py](#auth_helpers.py)<br>
-├─[authorizaition_mockup.py](#authorizaiton_mockup.py)<br>
-├─[chat_helpers.py](#chat_helpers.py)<br>
-├─[database.py](#database.py)<br>
-├─[gdrive_helpers.py](#gdrive_gelpers.py)<br>
-├─[history_helpers.py](#history_helpers.py)<br>
-└─[initialize.py](#initalize.py)<br>
+├─[ai_slide_talk.py](#ai_slide_talkpy)<br>
+├─[auth_helpers.py](#auth_helperspy)<br>
+├─[authorizaition_mockup.py](#authorizaiton_mockuppy)<br>
+├─[chat_helpers.py](#chat_helperspy)<br>
+├─[database.py](#databasepy)<br>
+├─[gdrive_helpers.py](#gdrive_gelperspy)<br>
+├─[history_helpers.py](#history_helperspy)<br>
+└─[initialize.py](#initalizepy)<br>
 
 # .streamlit
 Gitignored files for streamlit metadata
@@ -49,3 +49,8 @@ Main program. run `streamlit run ai_slide_talk.py` to start it.
 ## chat_helpers.py
 ## history_helpers.py
 ## initialize.py
+[File link](../blob/master/initialize.py)
+
+By calling `initialize_session_state`. It defines the `st.session_state` variables (if they don't exist). You can clear this state via the streamlit UI.
+
+If the variables aren't initialized, they will be with the values on the `defaults` list. These values are lazyly evaluated (using lambdas or functions). The order is important, that's why `defaults` is a list and not a dict.
