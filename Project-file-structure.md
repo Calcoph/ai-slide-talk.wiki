@@ -9,3 +9,14 @@ ai-slide-talk<br>
 ├─[chat_helpers.py](chat_helpers.py)<br>
 ├─[history_helpers.py](history_helpers.py)<br>
 └─[initialize.py](initialization)<br>
+
+# .streamlit
+## secrets.toml
+# data
+## embeddings
+# root
+## ai_slide_talk.py
+## auth_helpers.py
+## chat_helpers.py
+## history_helpers.py
+## initialize.py
