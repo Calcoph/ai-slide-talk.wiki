@@ -14,7 +14,7 @@ ai-slide-talk<br>
 ├─[database.py](#databasepy)<br>
 ├─[gdrive_helpers.py](#gdrive_gelperspy)<br>
 ├─[history_helpers.py](#history_helperspy)<br>
-└─[initialize.py](#initalizepy)<br>
+└─[initialize.py](#initializepy)<br>
 
 # .streamlit
 Gitignored files for streamlit metadata
@@ -44,10 +44,15 @@ Data generated when using the app
 Embeddings generated from the PDFs
 # root
 ## ai_slide_talk.py
+[File link](../blob/master/ai_slide_talk.py)
+
 Main program. run `streamlit run ai_slide_talk.py` to start it.
 ## auth_helpers.py
+[File link](../blob/master/auth_helpers.py)
 ## chat_helpers.py
+[File link](../blob/master/chat_helpers.py)
 ## history_helpers.py
+[File link](../blob/master/history_helpers.py)
 ## initialize.py
 [File link](../blob/master/initialize.py)
 
