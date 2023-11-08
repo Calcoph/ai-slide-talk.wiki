@@ -59,6 +59,15 @@ Interface to modify the user password and openAI key.
 Main program. run `streamlit run ai_slide_talk.py` to start it.
 ## auth_helpers.py
 [File link](../blob/master/auth_helpers.py)
+
+Contains functions to aid with authorization.
+
+* render_login_register()
+* load_userdb()
+* check_api_key(key)
+* create_new_user(userinfo, check_key)
+
+
 ## chat_helpers.py
 [File link](../blob/master/chat_helpers.py)
 ## history_helpers.py
