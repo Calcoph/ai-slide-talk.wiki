@@ -42,6 +42,16 @@ private_key = '???'
 Data generated when using the app
 ## embeddings
 Embeddings generated from the PDFs
+# pages
+When adding a python file to this module, it will be available as a page from the streamlit UI
+## LectureUpload.py
+[File link](../blob/master/LectureUpload.py)
+
+Page that lets you upload pdfs to the app.
+## User Settings.py
+[File link](../blob/master/User%20Settings.py)
+
+Interface to modify the user password and openAI key.
 # root
 ## ai_slide_talk.py
 [File link](../blob/master/ai_slide_talk.py)
