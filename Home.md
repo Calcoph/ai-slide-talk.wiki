@@ -3,3 +3,4 @@
 #### [2. Selection of Version Control & Wiki Tool](https://github.com/Calcoph/ai-slide-talk/wiki/2.-Selection-of-Version-Control-&-Wiki-Tool)
 #### [3. Project Design](https://github.com/Calcoph/ai-slide-talk/wiki/3.-Project-Design)
 #### [4. Technical Setup](https://github.com/Calcoph/ai-slide-talk/wiki/4.-Technical-Setup)
+#### [Project file structure](https://github.com/Calcoph/ai-slide-talk/wiki/Project-file-structure)
