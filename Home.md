@@ -7,6 +7,8 @@
    1. [Objectives](2.-Introduction#Objectives)
 1. [State of the Art](3.-State-of-the-Art)
 1. [Selection of Version Control & Wiki Tool](4.-Selection-of-Version-Control-&-Wiki-Tool)
+   1. [Selection of Version Control](4.-Selection-of-Version-Control-&-Wiki-Tool#Selection-of-Version-Control)
+   1. [Selection of Wiki](4.-Selection-of-Version-Control-&-Wiki-Tool#Selection-of-Wiki)
 1. [5. Legal implications](5.-Legal-Implications)
 1. [6. Project Timeline](6.-Project-Timeline)
 1. [7. Technical Setup](7.-Technical-Setup)
