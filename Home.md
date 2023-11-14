@@ -13,5 +13,4 @@
 1. [Project Timeline](6.-Project-Timeline)
 1. [Technical Setup](7.-Technical-Setup)
 1. [Project Design](8.-Project-Design)
-1. [Project file structure](9.-Project-file-structure)
-1. [Conclusions](10.-Conclusions)
+1. [Conclusions](9.-Conclusions)
